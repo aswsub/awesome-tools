@@ -76,6 +76,7 @@ All of these tools and/or resources are free and open source unless specified
 
 - [Recordly](https://recordly.dev/) - An open source screen recording application aimed at the use case of demo/product videos `Free` `OSS`
 
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Responsively](https://responsively.app/) - A must-have tool for developers that enables simple and easy testing for multiple device types `Free` `OSS`
 
 - [Scrcpy](https://github.com/Genymobile/scrcpy) - Application that allows for the control of android devices from desktop operating systems. `Free` `OSS`
